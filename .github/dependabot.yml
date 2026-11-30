@@ -1,0 +1,14 @@
+version: 2
+updates:
+- package-ecosystem: docker
+  directory: /
+  schedule:
+    interval: cron
+    cronjob: 57 11 * * *
+    timezone: Etc/UTC
+- package-ecosystem: github-actions
+  directory: /
+  schedule:
+    interval: cron
+    cronjob: 57 11 * * *
+    timezone: Etc/UTC
